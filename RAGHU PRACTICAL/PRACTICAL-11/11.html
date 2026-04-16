@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Navbar with Welcome Section</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<!-- Navbar -->
+<nav class="bg-teal-600 p-4">
+<div class="container mx-auto flex justify-between items-center">
+<h1 class="text-white text-xl font-bold">MyWebsite</h1>
+
+<ul class="flex space-x-6 text-white items-center">
+<li><a href="#" class="hover:text-yellow-200">Home</a></li>
+<li><a href="#" class="hover:text-yellow-200">About</a></li>
+
+<!-- Dropdown --><li class="relative group">
+<button class="hover:text-yellow-200">
+Services ▼
+</button>
+
+<ul class="absolute hidden group-hover:block bg-white text-black mt-2 rounded
+shadow-lg w-40">
+<li><a href="#" class="block px-4 py-2 hover:bg-gray-200">Web Design</a></li>
+<li><a href="#" class="block px-4 py-2 hover:bg-gray-200">Development</a></li>
+<li><a href="#" class="block px-4 py-2 hover:bg-gray-200">SEO</a></li>
+</ul>
+</li>
+
+<li><a href="#" class="hover:text-yellow-200">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<!-- Welcome Section -->
+<section class="flex items-center justify-center h-[80vh] bg-gradient-to-r from-orange-400
+via-pink-400 to-red-400">
+<div class="text-center text-white">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">
+Welcome to My Website
+</h1>
+<p class="text-lg mb-6">
+We provide amazing services to grow your business 🚀
+</p>
+
+<button class="bg-white text-orange-500 px-6 py-2 rounded-full font-semibold hover:bg-
+gray-200">
+
+Get Started
+</button>
+</div>
+</section>
+
+</body>
+</html>
